@@ -2,7 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Fonte e fundo básicos */
 body {
   font-family: 'Inter', sans-serif;
   background-color: #f7f7f7;
